@@ -104,24 +104,24 @@ def render(delivered: pd.DataFrame, merged: pd.DataFrame, dims: dict, filters: d
     with tab_table:
         sev_cls = {"High": "z-badge-high", "Medium": "z-badge-med", "Low": "z-badge-low"}
         rows_html = "".join(
-            f"<tr><td style='padding:7px;'><span class='z-badge {sev_cls[r.Severity]}'>{r.Severity}</span></td>"
-            f"<td style='padding:7px;'><b>{r.Issue}</b></td>"
-            f"<td style='padding:7px;text-align:right'>{r._3:,}</td>"
-            f"<td style='padding:7px;'>{r.Impact}</td>"
-            f"<td style='padding:7px;'>{r._5}</td></tr>"
+            f"<tr><td><span class='z-badge {sev_cls[r.Severity]}'>{r.Severity}</span></td>"
+            f"<td><b>{r.Issue}</b></td>"
+            f"<td style='text-align:right; font-variant-numeric:tabular-nums;'>{r._3:,}</td>"
+            f"<td>{r.Impact}</td>"
+            f"<td>{r._5}</td></tr>"
             for r in issues.itertuples()
         )
         st.markdown(
             f"""
-            <div class="z-card" style="overflow-x:auto;">
-                <table style="width:100%; border-collapse:collapse; font-size:0.86rem;">
+            <div class="z-card" style="padding:0; overflow-x:auto;">
+                <table class="z-table">
                     <thead>
-                        <tr style="border-bottom:2px solid #E2E8F0; color:#475569;">
-                            <th style="text-align:left;padding:7px;">Severity</th>
-                            <th style="text-align:left;padding:7px;">Issue</th>
-                            <th style="text-align:right;padding:7px;">Affected Rows</th>
-                            <th style="text-align:left;padding:7px;">Impact</th>
-                            <th style="text-align:left;padding:7px;">Fix Applied</th>
+                        <tr>
+                            <th>Severity</th>
+                            <th>Issue</th>
+                            <th style="text-align:right;">Affected Rows</th>
+                            <th>Impact</th>
+                            <th>Fix Applied</th>
                         </tr>
                     </thead>
                     <tbody>{rows_html}</tbody>

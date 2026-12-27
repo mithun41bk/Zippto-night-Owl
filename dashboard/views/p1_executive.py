@@ -162,15 +162,17 @@ def render(delivered: pd.DataFrame, merged: pd.DataFrame, dims: dict, filters: d
         with c6:
             st.markdown(
                 """
-                <div class="z-card" style="margin-top:0.2rem; height:320px; display:flex; flex-direction:column; justify-content:center;">
-                    <div style="font-size:0.78rem; font-weight:700; color:#2563EB; text-transform:uppercase; letter-spacing:0.04em;">Executive Takeaway</div>
-                    <div style="font-size:1.15rem; font-weight:800; color:#0F172A; margin:0.35rem 0 0.6rem 0;">Modify & Consolidate Night Operations</div>
-                    <div style="font-size:0.89rem; color:#334155; line-height:1.55;">
-                        • <b>Demand is sticky</b> — night orders repeat strongly and show no daytime cannibalization.<br>
-                        • <b>Profit is dragged down</b> by fixed store costs in low-density cities and the blanket free-delivery offer.<br>
-                        • <b>Ending free delivery</b> turns Bengaluru profitable and brings Mumbai near break-even.<br>
-                        • Use the <b>Data Decision Assistant AI</b> page to explore any question interactively.
+                <div class="z-card" style="height:340px; display:flex; flex-direction:column; justify-content:center; border-left:3.5px solid #2563EB;">
+                    <span class="z-badge z-badge-accent" style="width:fit-content;">Executive decision</span>
+                    <div style="font-size:1.14rem; font-weight:700; color:#0F172A; margin:0.55rem 0 0.25rem 0; letter-spacing:-0.015em;">
+                        Modify and consolidate night operations
                     </div>
+                    <ul class="z-takeaway-list">
+                        <li><b>Demand is sticky</b> — night orders repeat strongly with no daytime cannibalization.</li>
+                        <li><b>Profit is dragged down</b> by fixed store costs in low-density cities and blanket free delivery.</li>
+                        <li><b>Ending free delivery</b> turns Bengaluru profitable and brings Mumbai near break-even.</li>
+                        <li>Open <b>Data Decision Assistant AI</b> to query any verified metric directly.</li>
+                    </ul>
                 </div>
                 """,
                 unsafe_allow_html=True,

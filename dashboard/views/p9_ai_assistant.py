@@ -309,10 +309,10 @@ def render(delivered: pd.DataFrame, merged: pd.DataFrame, dims: dict, filters: d
                 key="ai_search_query",
             )
         with col_btn:
-            ask_clicked = st.button("✨ Ask AI", key="ai_ask_btn", use_container_width=True)
+            ask_clicked = st.button("Ask assistant", key="ai_ask_btn", use_container_width=True)
 
         # Quick suggestion buttons
-        st.caption("Quick questions (click to open answer):")
+        st.caption("Quick questions:")
         btn_cols = st.columns(4)
         clicked_q = None
         for idx, qq in enumerate(QUICK_QUESTIONS):
@@ -323,7 +323,7 @@ def render(delivered: pd.DataFrame, merged: pd.DataFrame, dims: dict, filters: d
     active_q = clicked_q or (user_q.strip() if (ask_clicked or user_q.strip()) else "")
 
     # Optional Live API Key Configuration (kept safe, never hardcoded!)
-    with st.expander("⚙️ Optional: Connect Live AI API (Gemini or OpenAI) — Deployment Guide", expanded=False):
+    with st.expander("Optional: Connect a live AI API (Gemini or OpenAI) — Streamlit Cloud setup", expanded=False):
         st.markdown(
             "By default, this assistant runs **100% free with zero API key** using verified live calculations on your dataset "
             "(works out of the box on **Streamlit Community Cloud**).\n\n"
@@ -350,9 +350,9 @@ def render(delivered: pd.DataFrame, merged: pd.DataFrame, dims: dict, filters: d
         with st.container(key="ai_answer_card"):
             st.markdown(
                 f"""
-                <div class="z-card" style="border-left: 4px solid {ACCENT};">
-                    <div style="font-size:0.75rem; font-weight:700; color:{ACCENT}; text-transform:uppercase;">AI Decision Answer</div>
-                    <div style="font-size:1.0rem; font-weight:700; color:#0F172A; margin:0.2rem 0 0.5rem 0;">“{active_q}”</div>
+                <div class="z-card" style="border-left: 3.5px solid {ACCENT};">
+                    <span class="z-badge z-badge-accent">Verified answer</span>
+                    <div style="font-size:1.0rem; font-weight:600; color:#0F172A; margin:0.45rem 0 0 0;">{active_q}</div>
                 </div>
                 """,
                 unsafe_allow_html=True,

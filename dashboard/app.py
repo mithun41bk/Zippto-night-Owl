@@ -19,7 +19,7 @@ from views import (
 )
 
 st.set_page_config(
-    page_title="Zippto Night Owl Dashboard",
+    page_title="Zippto Night Owl — Operations & Finance BI",
     page_icon="🦉",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -43,14 +43,20 @@ ALL_STORES = sorted(dims["stores"]["store_id"].unique().tolist())
 MIN_DATE = DEFAULT_FILTERS["global_date_start"]
 MAX_DATE = DEFAULT_FILTERS["global_date_end"]
 
-# Dark Navy Sidebar
+# Dark Night-Sky Left Rail Sidebar
 with st.sidebar:
     st.markdown(
         """
         <div class="z-brand">
-            <div class="z-brand-title">🦉 Zippto Night Owl</div>
-            <div class="z-brand-sub">Executive BI & Decision Dashboard</div>
+            <div class="z-brand-row">
+                <span class="z-brand-mark">🦉</span>
+                <div>
+                    <div class="z-brand-title">Zippto Night Owl</div>
+                    <div class="z-brand-sub">Operations &amp; Finance BI</div>
+                </div>
+            </div>
         </div>
+        <div class="z-nav-label">Pages</div>
         """,
         unsafe_allow_html=True,
     )
@@ -61,13 +67,11 @@ with st.sidebar:
     current_page = PAGES[page_idx]
     pid = current_page["id"]
 
-    # Highlight active page accent on sidebar selected item
+    # Bind active page accent color cleanly
     st.markdown(
         f"""
         <style>
-        section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] > label:has(input:checked) {{
-            border-left: 3px solid {current_page['accent']} !important;
-        }}
+        :root {{ --accent: {current_page['accent']}; }}
         </style>
         """,
         unsafe_allow_html=True,
@@ -77,9 +81,9 @@ with st.sidebar:
 
     # Show only applicable filters per page
     if pid in ("data_quality", "ai_assistant"):
-        st.caption("Global filters apply to analytical pages (1–7).")
+        st.caption("Global filters apply to analytical pages (Executive through Financial).")
     else:
-        st.markdown("**Filters**")
+        st.markdown('<div class="z-nav-label" style="padding-left:0;">Filters</div>', unsafe_allow_html=True)
         d_start = st.date_input("Start date", min_value=MIN_DATE, max_value=MAX_DATE, key="global_date_start")
         d_end = st.date_input("End date", min_value=MIN_DATE, max_value=MAX_DATE, key="global_date_end")
         if d_start > d_end:
@@ -93,10 +97,10 @@ with st.sidebar:
         if pid in ("executive", "orders", "experiment", "financial"):
             st.selectbox("Experiment group", ["All", "control", "free_delivery"], key="global_exp")
 
-        st.button("↺ Reset filters", key="global_reset", use_container_width=True, on_click=reset_filters_callback)
+        st.button("Reset filters", key="global_reset", use_container_width=True, on_click=reset_filters_callback)
 
     st.divider()
-    st.caption("Data window: 3 Aug – 22 Nov 2026 (IST)\nNight launch: 28 Sep 2026")
+    st.caption("Data window: 3 Aug – 22 Nov 2026 (IST)\nNight launch: 28 Sep 2026 · 16 weeks")
 
 filters = {k: st.session_state[k] for k in DEFAULT_FILTERS}
 
@@ -113,3 +117,13 @@ ROUTER = {
 }
 
 ROUTER[pid](delivered, merged, dims, filters)
+
+st.markdown(
+    """
+    <div class="z-footer">
+        <span>Zippto Night Owl Analytics · Cleaned dataset (316,981 delivered orders)</span>
+        <span>All timestamps normalized to Asia/Kolkata (IST) · Night window 00:00–03:59</span>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
