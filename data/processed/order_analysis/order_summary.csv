@@ -1,0 +1,22 @@
+metric,value,unit,notes
+raw_rows,340249.0,rows,Raw rows in orders.csv
+duplicate_order_id_rows_removed,3702.0,rows,Duplicate order_id rows removed
+unique_test_orders_removed,900.0,orders,Test orders removed
+refund_rows_linked_not_new_orders,10005.0,orders,Refund rows linked to original orders
+total_valid_orders,325642.0,orders,Delivered + cancelled unique real orders
+delivered_orders,316981.0,orders,Successfully delivered orders
+cancelled_orders,8661.0,orders,Cancelled orders
+delivery_success_pct,97.3403,%,Delivered / valid orders
+cancellation_pct,2.6597,%,Cancelled / valid orders
+refunded_delivered_orders,10005.0,orders,Delivered orders with a refund
+refunded_orders_pct_of_delivered,3.1563,%,Refunded / delivered orders
+total_gross_gmv_inr,179631206.2,INR,Gross GMV on delivered orders
+total_refund_amount_inr,3374553.45,INR,Total linked refund amount
+total_net_gmv_inr,176256652.75,INR,Gross GMV minus refunds
+overall_aov_inr,566.69,INR,Average order value
+on_time_orders,214986.0,orders,Delivered within promised time
+late_orders,101995.0,orders,Delivered after promised time
+on_time_pct,67.823,%,On-time / delivered orders
+late_pct,32.177,%,Late / delivered orders
+utc_rows_converted_in_raw,102224.0,rows,UTC rows shifted to IST
+ist_rows_unchanged_in_raw,238025.0,rows,IST rows kept as is

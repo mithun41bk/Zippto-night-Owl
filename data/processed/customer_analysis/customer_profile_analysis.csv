@@ -1,0 +1,6 @@
+city,registered_customers,pct_of_registered,active_customers,zero_order_customers,active_rate_pct,delivered_orders,gross_gmv,avg_orders_per_registered,avg_orders_per_active,avg_gmv_per_active,median_gmv_per_active,high_activity_ord_p90_count,high_activity_ord_pct_of_active,high_value_gmv_p90_count,high_value_gmv_pct_of_active,high_activity_either_count,top_10pct_gmv_share_pct
+All Cities,42000,100.0,40334,1666,96.03,316981,179631206.2,7.55,7.86,4453.59,3698.88,4845,12.01,4034,10.0,5149,26.3
+Bengaluru,14374,34.22,13778,596,95.85,107135,60680176.29,7.45,7.78,4404.14,3646.04,1582,11.48,1336,9.7,1691,25.76
+Gurugram,7527,17.92,7246,281,96.27,56772,32270773.85,7.54,7.83,4453.6,3721.26,851,11.74,724,9.99,906,26.31
+Hyderabad,7458,17.76,7185,273,96.34,56044,31724538.97,7.51,7.8,4415.38,3673.02,848,11.8,705,9.81,896,25.89
+Mumbai,12641,30.1,12125,516,95.92,97030,54955717.09,7.68,8.0,4532.43,3757.26,1564,12.9,1269,10.47,1656,27.13

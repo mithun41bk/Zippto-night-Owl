@@ -1,0 +1,9 @@
+policy,city,cm_before_store,breakeven_ord_sn,scaled_ord_sn,net_cm_8wk
+control,Bengaluru,61.83,37.2,42.6,75430.0
+control,Mumbai,61.93,37.1,36.7,-6086.0
+control,Gurugram,61.08,37.7,21.1,-226502.0
+control,Hyderabad,63.28,36.3,21.5,-210871.0
+free_delivery,Bengaluru,38.37,59.9,47.2,-109314.0
+free_delivery,Mumbai,36.47,63.1,43.3,-161126.0
+free_delivery,Gurugram,36.49,63.0,25.7,-304977.0
+free_delivery,Hyderabad,37.31,61.6,23.7,-316978.0

@@ -1,0 +1,4 @@
+metric,control_mean,free_delivery_mean,abs_diff,rel_lift_pct,ci95_low,ci95_high,welch_t,t_p_value,mannwhitney_p
+Total orders / assigned user,4.0714,4.2006,0.1292,3.17,0.0635,0.1949,3.856,0.0001155,0.01768
+Day orders / assigned user,3.4213,3.4539,0.0326,0.95,-0.026,0.0912,1.091,0.2752,0.9189
+Night orders / assigned user,0.6501,0.7467,0.0966,14.85,0.067,0.1262,6.391,1.661e-10,0.01605

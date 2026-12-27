@@ -1,0 +1,6 @@
+city,registered_customers,active_customers,zero_order_customers,one_time_customers,repeat_customers,repeat_rate_of_active_pct,repeat_rate_of_registered_pct,one_time_orders,repeat_customer_orders,repeat_orders_share_pct,avg_orders_per_active,avg_orders_per_registered,avg_orders_per_repeat_cust,median_gap_days,mean_gap_days,p25_gap_days,p75_gap_days
+All Cities,42000,40334,1666,2723,37611,93.25,89.55,2723,314258,99.14,7.86,7.55,8.36,6.51,10.61,2.6,14.01
+Bengaluru,14374,13778,596,953,12825,93.08,89.22,953,106182,99.11,7.78,7.45,8.28,6.59,10.67,2.64,14.08
+Gurugram,7527,7246,281,477,6769,93.42,89.93,477,56295,99.16,7.83,7.54,8.32,6.54,10.68,2.6,14.06
+Hyderabad,7458,7185,273,500,6685,93.04,89.64,500,55544,99.11,7.8,7.51,8.31,6.52,10.67,2.6,14.04
+Mumbai,12641,12125,516,793,11332,93.46,89.64,793,96237,99.18,8.0,7.68,8.49,6.37,10.48,2.54,13.89

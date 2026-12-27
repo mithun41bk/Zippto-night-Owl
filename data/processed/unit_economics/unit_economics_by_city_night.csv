@@ -1,0 +1,5 @@
+city,night_orders,aov,avg_net_rev,cm_before_store,store_cost_total,store_cost_per_ord,cm_per_order,total_night_cm,cm_after_refund,orders_per_store_night,breakeven_orders_sn
+Hyderabad,5061,478.21,114.65,49.65,515200.0,101.8,-52.14,-263896.17,-54.67,22.59,46.32
+Gurugram,5239,471.39,112.68,47.68,515200.0,98.34,-50.65,-265379.95,-53.49,23.39,48.23
+Mumbai,8973,472.94,113.01,48.01,515200.0,57.42,-9.41,-84421.58,-12.34,40.06,47.91
+Bengaluru,10070,477.32,114.39,49.39,515200.0,51.16,-1.77,-17815.72,-4.69,44.96,46.57

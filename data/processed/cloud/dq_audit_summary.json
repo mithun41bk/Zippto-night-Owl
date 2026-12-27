@@ -1,0 +1,29 @@
+{
+  "raw_rows": 340249,
+  "dup_exact": 1133,
+  "dup_near": 2569,
+  "dup_oid": 3702,
+  "dup_real": 3685,
+  "dup_test": 17,
+  "test_raw": 917,
+  "test_unique": 900,
+  "refund_rows": 10005,
+  "cancelled_rows": 8661,
+  "delivered_rows": 316981,
+  "utc_rows": 102224,
+  "ist_rows": 238025,
+  "non_canon_cities": 102359,
+  "raw_city_variants": 13,
+  "missing_rows": [
+    {
+      "column": "promo_code",
+      "missing_count": 280899,
+      "missing_pct": 82.56
+    },
+    {
+      "column": "delivered_minutes",
+      "missing_count": 18921,
+      "missing_pct": 5.56
+    }
+  ]
+}

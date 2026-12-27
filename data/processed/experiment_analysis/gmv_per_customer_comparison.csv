@@ -1,0 +1,6 @@
+metric,control_mean,free_delivery_mean,abs_diff,rel_lift_pct,ci95_low,ci95_high,welch_t,t_p_value,mannwhitney_p
+Total GMV / assigned user (INR),2272.4585,2346.4252,73.9667,3.25,35.9855,111.9478,3.817,0.0001353,0.01194
+Day GMV / assigned user (INR),1963.9444,1991.3397,27.3953,1.39,-7.6889,62.4794,1.53,0.1259,0.5765
+Night GMV / assigned user (INR),308.5141,355.0855,46.5714,15.1,32.0307,61.1121,6.278,3.473e-10,0.02322
+Night CM bef store / user (INR),40.2984,27.8211,-12.4774,-30.96,-14.1554,-10.7993,-14.574,5.503e-48,1.845e-16
+Total CM bef store / user (INR),371.8357,364.3706,-7.465,-2.01,-13.772,-1.158,-2.32,0.02035,0.0007746

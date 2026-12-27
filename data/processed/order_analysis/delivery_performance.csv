@@ -1,0 +1,18 @@
+level,city,period,delivered_orders,on_time_orders,late_orders,on_time_pct,late_pct,avg_promised_minutes,avg_delivered_minutes,median_delivered_minutes,p90_delivered_minutes,avg_delay_late_orders_min
+overall,All Cities,All Hours,316981,214986,101995,67.82,32.18,10.46,9.44,9.0,14.0,2.82
+period,All Cities,Day,287638,191420,96218,66.55,33.45,10.0,9.12,9.0,13.0,2.84
+period,All Cities,Night,29343,23566,5777,80.31,19.69,15.0,12.51,13.0,17.0,2.47
+city,Bengaluru,All Hours,107135,72640,34495,67.8,32.2,10.47,9.45,9.0,14.0,2.82
+city,Gurugram,All Hours,56772,38413,18359,67.66,32.34,10.46,9.45,9.0,14.0,2.83
+city,Hyderabad,All Hours,56044,37973,18071,67.76,32.24,10.45,9.43,9.0,14.0,2.82
+city,Mumbai,All Hours,97030,65960,31070,67.98,32.02,10.46,9.42,9.0,14.0,2.81
+city_period,Bengaluru,Day,97065,64558,32507,66.51,33.49,10.0,9.13,9.0,14.0,2.84
+city_period,Bengaluru,Night,10070,8082,1988,80.26,19.74,15.0,12.51,13.0,17.0,2.47
+city_period,Gurugram,Day,51533,34226,17307,66.42,33.58,10.0,9.13,9.0,14.0,2.85
+city_period,Gurugram,Night,5239,4187,1052,79.92,20.08,15.0,12.56,13.0,17.0,2.45
+city_period,Hyderabad,Day,50983,33920,17063,66.53,33.47,10.0,9.12,9.0,14.0,2.84
+city_period,Hyderabad,Night,5061,4053,1008,80.08,19.92,15.0,12.51,13.0,17.0,2.43
+city_period,Mumbai,Day,88057,58716,29341,66.68,33.32,10.0,9.11,9.0,13.0,2.82
+city_period,Mumbai,Night,8973,7244,1729,80.73,19.27,15.0,12.5,13.0,17.0,2.52
+since_launch_period,All Cities,Day,144383,96136,48247,66.58,33.42,10.0,9.12,9.0,14.0,2.85
+since_launch_period,All Cities,Night,29343,23566,5777,80.31,19.69,15.0,12.51,13.0,17.0,2.47

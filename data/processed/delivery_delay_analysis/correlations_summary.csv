@@ -1,0 +1,32 @@
+scope,x_var,y_var,n,pearson_r,pearson_p,spearman_rho,spearman_p,slope,intercept,r_squared,note
+All Delivered,promised_minutes,delivered_minutes,316981,0.2853,0.0,0.2609,0.0,0.67866,2.3345,0.08142,Strong jump from 10-min Day to 15-min Night SLA
+All Delivered,promised_minutes,delay_minutes,316981,-0.1396,0.0,-0.1244,0.0,-0.32134,2.3345,0.01949,Higher SLA reduces signed delay & late rate
+All Delivered,promised_minutes,is_late,316981,-0.0854,0.0,-0.0854,0.0,-0.02753,0.6098,0.00729,Point-biserial correlation
+All Delivered,store_hour_orders,delay_minutes,316981,-0.045,1.556e-141,-0.0279,1.481e-55,-0.03609,-0.7451,0.00202,Confounded by Day vs Night volume & SLA!
+All Delivered,city_hour_orders,delay_minutes,316981,0.0027,0.1314,0.0031,0.08426,0.00046,-1.0485,1e-05,Confounded by Day vs Night volume & SLA!
+All Delivered,rider_hour_orders,delay_minutes,316981,0.0037,0.03665,0.0029,0.09836,0.01357,-1.0513,1e-05,Concurrent rider-hour orders
+All Delivered,rider_day_orders,delay_minutes,316981,-0.0109,9.02e-10,-0.0088,6.681e-07,-0.00717,-0.928,0.00012,Daily rider order count
+All Delivered,gmv,delay_minutes,316981,0.0117,3.718e-11,0.0113,2.136e-10,0.00014,-1.1095,0.00014,Order value vs delay
+All Delivered,discount,delay_minutes,316981,-0.0001,0.9585,-0.0007,0.7101,-1e-05,-1.0275,0.0,Discount vs delay
+All Delivered,has_promo,delay_minutes,316981,-0.0014,0.4465,-0.0012,0.5077,-0.01175,-1.0255,0.0,Promo flag vs delay
+All Delivered,is_weekend,delay_minutes,316981,0.0016,0.3619,0.0012,0.5146,0.01195,-1.0311,0.0,Weekend vs weekday
+Day Only (10m SLA),store_hour_orders,delay_minutes,287638,0.0017,0.3696,0.0016,0.3887,0.00152,-0.8901,0.0,True same-SLA volume test
+Day Only (10m SLA),city_hour_orders,delay_minutes,287638,0.0023,0.2114,0.0021,0.2683,0.0004,-0.897,1e-05,True same-SLA city volume test
+Day Only (10m SLA),store_day_orders,delay_minutes,287638,0.0001,0.9782,-0.0001,0.9652,0.0,-0.8794,0.0,Store daily volume test
+Day Only (10m SLA),rider_hour_orders,delay_minutes,287638,0.0043,0.02254,0.0029,0.1193,0.01532,-0.9056,2e-05,Rider-hour load (Day)
+Day Only (10m SLA),rider_day_orders,delay_minutes,287638,-0.0007,0.7059,-0.0002,0.9013,-0.00046,-0.8726,0.0,Rider-day load (Day)
+Day Only (10m SLA),hour_ist,delay_minutes,287638,0.0039,0.03877,0.003,0.1117,0.0028,-0.9236,1e-05,Time-of-day trend (06-23)
+Day Only (10m SLA),gmv,delay_minutes,287638,-0.0032,0.08603,-0.0037,0.04728,-4e-05,-0.8568,1e-05,Basket value (Day)
+Day Only (10m SLA),is_weekend,delay_minutes,287638,0.0021,0.2612,0.0014,0.4435,0.01521,-0.8833,0.0,Weekend effect (Day)
+Night Only (15m SLA),store_hour_orders,delay_minutes,29343,-0.0065,0.2643,-0.0065,0.2651,-0.00369,-2.4412,4e-05,True same-SLA volume test (Night)
+Night Only (15m SLA),city_hour_orders,delay_minutes,29343,-0.0051,0.3781,-0.0044,0.4537,-0.00083,-2.4482,3e-05,True same-SLA city volume test (Night)
+Night Only (15m SLA),rider_hour_orders,delay_minutes,29343,-0.0047,0.4249,-0.0051,0.3777,-0.01761,-2.4551,2e-05,Rider-hour load (Night)
+Night Only (15m SLA),rider_day_orders,delay_minutes,29343,-0.0011,0.8564,-0.0006,0.9241,-0.00071,-2.4749,0.0,Rider-day load (Night)
+Night Only (15m SLA),hour_ist,delay_minutes,29343,0.0051,0.3814,0.0059,0.3083,0.01783,-2.5028,3e-05,Time-of-night trend (00-03)
+Night Only (15m SLA),gmv,delay_minutes,29343,-0.0052,0.3697,-0.0019,0.742,-8e-05,-2.4471,3e-05,Basket value (Night)
+Store-Hour Agg (All),orders,mean_delay,57137,-0.041,1e-22,-0.014,0.0008139,-0.02108,-0.8626,0.00168,Aggregated store-hour (SLA mixed)
+Store-Hour Agg (Day),orders,mean_delay,53608,0.0027,0.5292,0.0166,0.0001201,0.00148,-0.8898,1e-05,Aggregated store-hour (10m SLA)
+Store-Hour Agg (Night),orders,mean_delay,3529,-0.0206,0.2217,-0.0234,0.165,-0.006,-2.4132,0.00042,Aggregated store-hour (15m SLA)
+"Rider Level (All, n=240)",orders,mean_delay,240,-0.0689,0.288,-0.0882,0.173,-2e-05,-1.0025,0.00474,Total rider orders vs avg delay
+"Rider Level (All, n=240)",orders,late_pct,240,-0.0656,0.3112,-0.0665,0.3051,-0.00023,32.5038,0.00431,Total rider orders vs late %
+"Rider Level (Day, n=240)",orders,mean_delay,240,-0.0425,0.5128,-0.0662,0.3071,-1e-05,-0.8625,0.0018,Day rider orders vs avg delay

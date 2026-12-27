@@ -1,0 +1,13 @@
+metric,test,abs_diff,rel_lift_pct,p_value,significant_at_5pct
+Any post-launch order,Chi-square,0.04,0.05,0.9035,False
+At least one night order,Chi-square,0.35,1.67,0.3837,False
+2+ post-launch orders (overall),Chi-square,0.11,0.15,0.803,False
+2+ night orders,Chi-square,1.34,7.59,0.0004,True
+Total orders / assigned user,Welch t-test,0.1292,3.17,0.0001155,True
+Day orders / assigned user,Welch t-test,0.0326,0.95,0.2752,False
+Night orders / assigned user,Welch t-test,0.0966,14.85,1.661e-10,True
+Total GMV / assigned user (INR),Welch t-test,73.9667,3.25,0.0001353,True
+Day GMV / assigned user (INR),Welch t-test,27.3953,1.39,0.1259,False
+Night GMV / assigned user (INR),Welch t-test,46.5714,15.1,3.473e-10,True
+Night CM bef store / user (INR),Welch t-test,-12.4774,-30.96,5.503e-48,True
+Total CM bef store / user (INR),Welch t-test,-7.465,-2.01,0.02035,True
