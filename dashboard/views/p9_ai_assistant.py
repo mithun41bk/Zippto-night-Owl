@@ -244,7 +244,7 @@ def _try_llm_answer(q: str, facts: dict, provider: str, api_key: str) -> str | N
         if provider == "Gemini":
             from google import genai
             client = genai.Client(api_key=api_key)
-            resp = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+            resp = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
             return resp.text
         if provider == "OpenAI":
             from openai import OpenAI
