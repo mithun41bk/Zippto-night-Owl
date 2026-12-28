@@ -23,7 +23,7 @@ The project analyzes order performance, customer behaviour, store operations, de
 **Entry Point:** `dashboard/app.py`
 
 - **GitHub Repository:** https://github.com/mithun41bk/Zippto-night-Owl
-- **Deploy Dashboard:** https://share.streamlit.io/
+- **Deploy Dashboard:**[ https://share.streamlit.io/](https://zippto-night-owl-9mubvtkbjmx9qgypgqkega.streamlit.app/)
 
 To deploy, connect the repository to Streamlit Community Cloud.
 
